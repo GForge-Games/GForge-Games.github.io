@@ -1,2 +1,105 @@
-<h1>G.Forge - Official Website</h1>
-<p>Welcome! Our Privacy Policy and App-Ads.txt are hosted here.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ZMIEŃ: nazwa studia / Twoje imię -->
+  <title>G.Forge — Games</title>
+  <meta name="description" content="Indie games by YOUR STUDIO NAME.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="logo-mark"></span>YOUR STUDIO NAME</a>
+      <nav>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="privacy-policy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="beam r"></div>
+    <div class="beam g"></div>
+    <div class="beam b"></div>
+    <div class="wrap">
+      <h1>Small games,<br>made with care.</h1>
+      <!-- ZMIEŃ: krótki opis siebie -->
+      <p>I'm an independent game developer and 3D artist making mobile puzzle games and assets for game developers.</p>
+    </div>
+  </div>
+
+  <main>
+    <section id="games">
+      <div class="wrap">
+        <h2>Games</h2>
+        <div class="games">
+
+          <!-- ===== GRA 1 — skopiuj cały blok <article>, żeby dodać kolejną grę ===== -->
+          <article class="game">
+            <div class="game-img">
+              <!-- Wstaw obrazek: wrzuć plik do folderu images/ i odkomentuj linijkę niżej -->
+              <!-- <img src="images/game1.png" alt="Game 1 screenshot"> -->
+              Screenshot
+            </div>
+            <div class="game-body">
+              <span class="tag">Android</span>
+              <h3>Your Released Game</h3>
+              <p>Short description of the game — one or two sentences about what the player does.</p>
+              <!-- ZMIEŃ: link do gry w Google Play -->
+              <a class="btn" href="https://play.google.com/store/apps/details?id=com.gforge.simonshift" target="_blank" rel="noopener">Get it on Google Play</a>
+            </div>
+          </article>
+
+          <!-- ===== GRA 2 ===== -->
+          <article class="game">
+            <div class="game-img">
+              <!-- <img src="images/raylike.png" alt="RayLike screenshot"> -->
+              Screenshot
+            </div>
+            <div class="game-body">
+              <span class="tag soon">Coming soon</span>
+              <h3>PrisMix</h3>
+              <p>An isometric puzzle game about light. Guide colored beams with mirrors and filters. Mix and split colors, and light up every receiver.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="padding-top:0">
+      <div class="wrap about">
+        <div>
+          <h2>About</h2>
+          <!-- ZMIEŃ: kilka zdań o sobie -->
+          <p>Hi! I'm a graphic artist working in Unity, Godot and Blender. I create my own mobile games and publish 3D assets on the Unity Asset Store.</p>
+          
+          <p>
+            <!-- ZMIEŃ albo usuń: link do Twojego profilu na Asset Store -->
+          <!--  <a href="https://assetstore.unity.com/publishers/YOUR_ID" target="_blank" rel="noopener">My assets on the Unity Asset Store →</a> -->
+        </p>
+        </div>
+
+        <div class="contact-box">
+          <p>Questions, bug reports or feedback?</p>
+          <!-- ZMIEŃ: Twój e-mail kontaktowy (ten sam co w Google Play) -->
+          <a class="btn" href="mailto:contact.gforge@gmail.com">contact.gforge@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> YOUR STUDIO NAME</span>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
