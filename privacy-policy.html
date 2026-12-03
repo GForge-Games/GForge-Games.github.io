@@ -6,6 +6,7 @@
   <title>Privacy Policy — G.Forge</title>
   <meta name="description" content="Privacy Policy for all games by G.Forge.">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
 
@@ -204,17 +205,6 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Przełącznik języka (EN / PL). Link z #pl na końcu otwiera od razu polską wersję.
-    function setLang(lang) {
-      document.querySelectorAll('[data-lang]').forEach(el => el.classList.toggle('show', el.dataset.lang === lang));
-      document.querySelectorAll('.lang-switch button').forEach(b => b.classList.toggle('on', b.dataset.set === lang));
-      document.documentElement.lang = lang;
-    }
-    document.querySelectorAll('.lang-switch button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
-    if (location.hash === '#pl') setLang('pl');
-  </script>
+  
 </body>
 </html>
