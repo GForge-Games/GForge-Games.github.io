@@ -1,22 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="G.Forge — Games" data-title-pl="G.Forge — Gry">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ZMIEŃ: nazwa studia / Twoje imię -->
   <title>G.Forge — Games</title>
-  <meta name="description" content="Indie games by G.Forge Games.">
+  <meta name="description" content="Indie games by G.Forge.">
   <link rel="stylesheet" href="style.css">
+  <script src="lang.js"></script>
 </head>
 <body>
+<!--
+  JAK TO DZIAŁA: każdy tekst jest dwa razy — z data-lang="en" i data-lang="pl".
+  Strona pokazuje tylko wersję w wybranym języku. Zmieniając tekst, zmień obie wersje.
+-->
 
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="index.html"><span class="logo-mark"></span>G.Forge Games</a>
+      <a class="logo" href="index.html"><span class="logo-mark"></span>G.Forge</a>
       <nav>
-        <a href="#games">Games</a>
-        <a href="#about">About</a>
-        <a href="privacy-policy.html">Privacy</a>
+        <a href="#games"><span data-lang="en">Games</span><span data-lang="pl">Gry</span></a>
+        <a href="#about"><span data-lang="en">About</span><span data-lang="pl">O mnie</span></a>
+        <a href="privacy-policy.html"><span data-lang="en">Privacy</span><span data-lang="pl">Prywatność</span></a>
+        <span class="lang-mini">
+          <button data-set="en">EN</button><button data-set="pl">PL</button>
+        </span>
       </nav>
     </div>
   </header>
@@ -26,44 +33,47 @@
     <div class="beam g"></div>
     <div class="beam b"></div>
     <div class="wrap">
-      <h1>Small games,<br>made with care.</h1>
-      <!-- ZMIEŃ: krótki opis siebie -->
-      <p>Independent games, designed and made by one person.</p>
+      <h1 data-lang="en">Small games,<br>made with care.</h1>
+      <h1 data-lang="pl">Małe gry,<br>robione z sercem.</h1>
+      <p data-lang="en">Independent games, designed and made by one person.</p>
+      <p data-lang="pl">Niezależne gry, zaprojektowane i stworzone przez jedną osobę.</p>
     </div>
   </div>
 
   <main>
     <section id="games">
       <div class="wrap">
-        <h2>Games</h2>
+        <h2><span data-lang="en">Games</span><span data-lang="pl">Gry</span></h2>
         <div class="games">
 
-          <!-- ===== GRA 1 — skopiuj cały blok <article>, żeby dodać kolejną grę ===== -->
+          <!-- ===== SIMON'S SHIFT — skopiuj cały blok <article>, żeby dodać kolejną grę ===== -->
           <article class="game">
             <div class="game-img">
-              <!-- Wstaw obrazek: wrzuć plik do folderu images/ i odkomentuj linijkę niżej -->
-              <img src="images/unnamed.webp" alt="Game 1 screenshot">
-              Screenshot
+              <img src="images/unnamed.webp" alt="Simon's Shift">
             </div>
             <div class="game-body">
               <span class="tag">Android</span>
               <h3>Simon's Shift</h3>
-              <p>The classic memory game, but the board won't sit still. Repeat the sequence as it shifts, rotates and changes the rules.</p>
-              <!-- ZMIEŃ: link do gry w Google Play -->
-              <a class="btn" href="https://play.google.com/store/apps/details?id=com.gforge.simonshift" target="_blank" rel="noopener">Get it on Google Play</a>
+              <p data-lang="en">The classic memory game, but the board won't sit still. Repeat the sequence as it shifts, rotates and changes the rules.</p>
+              <p data-lang="pl">Klasyczna gra pamięciowa, tylko plansza nie chce stać w miejscu. Powtarzaj sekwencję, gdy plansza się przesuwa, obraca i zmienia zasady.</p>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=com.gforge.simonshift" target="_blank" rel="noopener">
+                <img data-lang="en" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                <img data-lang="pl" src="https://play.google.com/intl/en_us/badges/static/images/badges/pl_badge_web_generic.png" alt="Pobierz z Google Play">
+              </a>
             </div>
           </article>
 
-          <!-- ===== GRA 2 ===== -->
+          <!-- ===== PRISMIX ===== -->
           <article class="game">
             <div class="game-img">
-              <!-- <img src="images/raylike.png" alt="RayLike screenshot"> -->
+              <!-- <img src="images/prismix.png" alt="PrisMix"> -->
               Screenshot
             </div>
             <div class="game-body">
-              <span class="tag soon">Coming soon</span>
+              <span class="tag soon"><span data-lang="en">Coming soon</span><span data-lang="pl">Wkrótce</span></span>
               <h3>PrisMix</h3>
-              <p>An isometric puzzle game about light. Guide colored beams with mirrors and filters. Mix and split colors, and light up every receiver.</p>
+              <p data-lang="en">An isometric puzzle game about light. Guide colored beams with mirrors and filters. Mix and split colors, and light up every receiver.</p>
+              <p data-lang="pl">Izometryczna gra logiczna o świetle. Prowadź kolorowe promienie za pomocą luster i filtrów. Mieszaj i rozdzielaj kolory, rozświetl każdy odbiornik.</p>
             </div>
           </article>
 
@@ -74,20 +84,19 @@
     <section id="about" style="padding-top:0">
       <div class="wrap about">
         <div>
-          <h2>About</h2>
-          <!-- ZMIEŃ: kilka zdań o sobie -->
-          <p>Hi! G.Forge is a one-person game studio from Poland.</p>
-          <p>I'm a graphic artist at heart, so I care a lot about how a game looks and feels in your hands. I build my games in Godot and make all the art myself in Blender.</p>
-          
-          <p>
-            <!-- ZMIEŃ albo usuń: link do Twojego profilu na Asset Store -->
-          <!--  <a href="https://assetstore.unity.com/publishers/YOUR_ID" target="_blank" rel="noopener">My assets on the Unity Asset Store →</a> -->
-        </p>
+          <h2><span data-lang="en">About</span><span data-lang="pl">O mnie</span></h2>
+          <div data-lang="en">
+            <p>Hi! G.Forge is a one-person game studio from Poland.</p>
+            <p>I'm a graphic artist at heart, so I care a lot about how a game looks and feels in your hands. I build my games in Godot and make all the art myself in Blender.</p>
+          </div>
+          <div data-lang="pl">
+            <p>Cześć! G.Forge to jednoosobowe studio gier z Polski.</p>
+            <p>Jestem przede wszystkim grafikiem, więc przykładam dużą wagę do tego, jak gra wygląda i jak się w nią gra. Gry tworzę w Godocie, a całą grafikę robię sam w Blenderze.</p>
+          </div>
         </div>
 
         <div class="contact-box">
-          <p>Questions, bug reports or feedback?</p>
-          <!-- ZMIEŃ: Twój e-mail kontaktowy (ten sam co w Google Play) -->
+          <p><span data-lang="en">Questions, bug reports or feedback?</span><span data-lang="pl">Pytania, zgłoszenia błędów albo opinie?</span></p>
           <a class="btn" href="mailto:contact.gforge@gmail.com">contact.gforge@gmail.com</a>
         </div>
       </div>
@@ -96,11 +105,10 @@
 
   <footer>
     <div class="wrap">
-      <span>© <span id="year">2026</span> G.Forge Games</span>
-      <a href="privacy-policy.html">Privacy Policy</a>
+      <span>© <span id="year">2026</span> G.Forge</span>
+      <a href="privacy-policy.html"><span data-lang="en">Privacy Policy</span><span data-lang="pl">Polityka prywatności</span></a>
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
