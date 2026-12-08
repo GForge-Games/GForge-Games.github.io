@@ -53,6 +53,7 @@ a:hover { text-decoration: underline; }
   width: 22px; height: 22px; border-radius: 5px;
   background: conic-gradient(var(--red), var(--green), var(--blue), var(--red));
 }
+.logo-img { width: 28px; height: 28px; object-fit: contain; display: block; }
 nav a { color: var(--muted); margin-left: 22px; font-size: 15px; }
 nav a:hover, nav a.active { color: var(--text); text-decoration: none; }
 
