@@ -1,11 +1,11 @@
 /* ===== Kolory — zmień tutaj, żeby przestylować całą stronę ===== */
 :root {
-  --bg: #0d0f14;
-  --panel: #161a22;
-  --panel-2: #1d222c;
+  --bg: #13161d;
+  --panel: #1b1f28;
+  --panel-2: #232833;
   --text: #e8ebf1;
   --muted: #9aa3b2;
-  --line: #2a303c;
+  --line: #2f3542;
   --red: #ff4d5e;
   --green: #3ddc84;
   --blue: #4d8dff;
@@ -37,7 +37,7 @@ a:hover { text-decoration: underline; }
 .site-header {
   border-bottom: 1px solid var(--line);
   position: sticky; top: 0; z-index: 10;
-  background: rgba(13, 15, 20, 0.85);
+  background: rgba(19, 22, 29, 0.85);
   backdrop-filter: blur(10px);
 }
 .site-header .wrap {
@@ -183,8 +183,13 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space
 footer a { color: var(--muted); }
 
 @media (max-width: 600px) {
-  nav a { margin-left: 12px; font-size: 14px; white-space: nowrap; }
-  .lang-mini { margin-left: 12px; }
+  .site-header .wrap { padding: 0 14px; }
+  nav { display: flex; align-items: center; }
+  nav a { margin-left: 10px; font-size: 13px; white-space: nowrap; }
+  .lang-mini { margin-left: 10px; flex-shrink: 0; }
+  .lang-mini button { padding: 4px 7px; font-size: 12px; }
+  .logo { gap: 7px; font-size: 15px; }
+  .logo-img { width: 26px; height: 26px; }
   .hero { padding: 80px 0 60px; }
   section { padding: 50px 0; }
 }
